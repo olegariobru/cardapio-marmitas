@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs>
+  <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%">
+    <feDropShadow dx="2" dy="4" stdDeviation="6" flood-color="#00000020"/>
+  </filter>
+</defs>
+<rect width="800" height="600" fill="#fbfaef" rx="8"/>
+<g filter="url(#shadow)">
+  <rect x="120" y="60" width="560" height="480" rx="24" fill="#d4cbb8"/>
+  <rect x="120" y="55" width="560" height="480" rx="24" fill="#e8e0d0" stroke="#c4baa6" stroke-width="2"/>
+  <line x1="400" y1="55" x2="400" y2="535" stroke="#c4baa6" stroke-width="1.5" stroke-dasharray="4"/>
+</g><g>
+    
+      <ellipse cx="230" cy="210" rx="80" ry="22" fill="#8b4a2a" transform="rotate(-5,230,210)"/>
+      <ellipse cx="228" cy="208" rx="70" ry="16" fill="#a05830" transform="rotate(-5,228,208)"/>
+    
+      <ellipse cx="250" cy="265" rx="80" ry="22" fill="#8b4a2a" transform="rotate(-2,250,265)"/>
+      <ellipse cx="248" cy="263" rx="70" ry="16" fill="#a05830" transform="rotate(-2,248,263)"/>
+    
+      <ellipse cx="270" cy="320" rx="80" ry="22" fill="#8b4a2a" transform="rotate(1,270,320)"/>
+      <ellipse cx="268" cy="318" rx="70" ry="16" fill="#a05830" transform="rotate(1,268,318)"/>
+    
+      <ellipse cx="290" cy="375" rx="80" ry="22" fill="#8b4a2a" transform="rotate(4,290,375)"/>
+      <ellipse cx="288" cy="373" rx="70" ry="16" fill="#a05830" transform="rotate(4,288,373)"/>
+    
+  </g><g>
+    <ellipse cx="210" cy="200" rx="25" ry="8" fill="#8a5028" opacity="0.5" transform="rotate(-10,210,200)"/><ellipse cx="245" cy="220" rx="25" ry="8" fill="#8a5028" opacity="0.5" transform="rotate(0,245,220)"/><ellipse cx="280" cy="240" rx="25" ry="8" fill="#8a5028" opacity="0.5" transform="rotate(10,280,240)"/>
+  </g><g>
+    <ellipse cx="470" cy="150" rx="18" ry="14" fill="#88b868" stroke="#70a050" stroke-width="1.5"/>
+        <line x1="462" y1="150" x2="478" y2="150" stroke="#70a050" stroke-width="0.8" opacity="0.4"/>
+    <ellipse cx="520" cy="150" rx="18" ry="14" fill="#88b868" stroke="#70a050" stroke-width="1.5"/>
+        <line x1="512" y1="150" x2="528" y2="150" stroke="#70a050" stroke-width="0.8" opacity="0.4"/>
+    <ellipse cx="570" cy="150" rx="18" ry="14" fill="#88b868" stroke="#70a050" stroke-width="1.5"/>
+        <line x1="562" y1="150" x2="578" y2="150" stroke="#70a050" stroke-width="0.8" opacity="0.4"/>
+    <ellipse cx="470" cy="210" rx="18" ry="14" fill="#88b868" stroke="#70a050" stroke-width="1.5"/>
+        <line x1="462" y1="210" x2="478" y2="210" stroke="#70a050" stroke-width="0.8" opacity="0.4"/>
+    <ellipse cx="520" cy="210" rx="18" ry="14" fill="#88b868" stroke="#70a050" stroke-width="1.5"/>
+        <line x1="512" y1="210" x2="528" y2="210" stroke="#70a050" stroke-width="0.8" opacity="0.4"/>
+  </g><g>
+    <rect x="460" y="310" width="45" height="7" rx="3.5" fill="#3a7020" transform="rotate(-30,482,313)"/>
+    <rect x="510" y="320" width="45" height="7" rx="3.5" fill="#4a8a28" transform="rotate(-15,532,323)"/>
+    <rect x="560" y="310" width="45" height="7" rx="3.5" fill="#3a7020" transform="rotate(0,582,313)"/>
+    <rect x="460" y="350" width="45" height="7" rx="3.5" fill="#4a8a28" transform="rotate(15,482,353)"/>
+    <rect x="510" y="340" width="45" height="7" rx="3.5" fill="#3a7020" transform="rotate(30,532,343)"/>
+    <rect x="560" y="350" width="45" height="7" rx="3.5" fill="#4a8a28" transform="rotate(-30,582,353)"/>
+    <rect x="460" y="370" width="45" height="7" rx="3.5" fill="#3a7020" transform="rotate(-15,482,373)"/>
+    <rect x="510" y="380" width="45" height="7" rx="3.5" fill="#4a8a28" transform="rotate(0,532,383)"/>
+  </g>
+</svg>

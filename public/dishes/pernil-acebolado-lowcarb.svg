@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs>
+  <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%">
+    <feDropShadow dx="2" dy="4" stdDeviation="6" flood-color="#00000020"/>
+  </filter>
+</defs>
+<rect width="800" height="600" fill="#fbfaef" rx="8"/>
+<g filter="url(#shadow)">
+  <rect x="120" y="60" width="560" height="480" rx="24" fill="#d4cbb8"/>
+  <rect x="120" y="55" width="560" height="480" rx="24" fill="#e8e0d0" stroke="#c4baa6" stroke-width="2"/>
+  <line x1="400" y1="55" x2="400" y2="535" stroke="#c4baa6" stroke-width="1.5" stroke-dasharray="4"/>
+</g><g>
+    <rect x="180" y="180" width="30" height="8" rx="4" fill="#d89868" transform="rotate(-30,195,184)"/>
+    <rect x="257.8134911250316" y="237.43219936541328" width="45" height="8" rx="4" fill="#c08050" transform="rotate(-20,280.3134911250316,241.43219936541328)"/>
+    <rect x="250.93008230928785" y="285.45595810613827" width="60" height="8" rx="4" fill="#c08050" transform="rotate(-10,280.93008230928785,289.45595810613827)"/>
+    <rect x="198.73403044896156" y="336.9185571596588" width="30" height="8" rx="4" fill="#d89868" transform="rotate(0,213.73403044896156,340.9185571596588)"/>
+    <rect x="206.99272065679082" y="402.06483167331703" width="45" height="8" rx="4" fill="#c08050" transform="rotate(10,229.49272065679082,406.06483167331703)"/>
+    <rect x="192.90719928526892" y="155.7840840113844" width="60" height="8" rx="4" fill="#c08050" transform="rotate(20,222.90719928526892,159.7840840113844)"/>
+    <rect x="259.9126007224763" y="237.6938575188527" width="30" height="8" rx="4" fill="#d89868" transform="rotate(30,274.9126007224763,241.6938575188527)"/>
+    <rect x="239.14590174096114" y="309.9971727276683" width="45" height="8" rx="4" fill="#c08050" transform="rotate(-30,261.6459017409611,313.9971727276683)"/>
+    <rect x="190.33041185486078" y="367.1670262906451" width="60" height="8" rx="4" fill="#c08050" transform="rotate(-20,220.33041185486078,371.1670262906451)"/>
+    <rect x="214.28098496485808" y="415.12911692528417" width="30" height="8" rx="4" fill="#d89868" transform="rotate(-10,229.28098496485808,419.12911692528417)"/>
+    <rect x="205.21002220959846" y="141.77739476230647" width="45" height="8" rx="4" fill="#c08050" transform="rotate(0,227.71002220959846,145.77739476230647)"/>
+    <rect x="259.2063178564768" y="207.21617694749278" width="60" height="8" rx="4" fill="#c08050" transform="rotate(10,289.2063178564768,211.21617694749278)"/>
+    <rect x="226.46521913796653" y="286.1134018708933" width="30" height="8" rx="4" fill="#d89868" transform="rotate(20,241.46521913796653,290.1134018708933)"/>
+    <rect x="184.2525592359378" y="367.95192677307756" width="45" height="8" rx="4" fill="#c08050" transform="rotate(30,206.7525592359378,371.95192677307756)"/>
+    <rect x="223.71003065562294" y="439.9886917100201" width="60" height="8" rx="4" fill="#c08050" transform="rotate(-30,253.71003065562294,443.9886917100201)"/>
+    <rect x="216.33239218317607" y="171.89841326619785" width="30" height="8" rx="4" fill="#d89868" transform="rotate(-20,231.33239218317607,175.89841326619785)"/>
+    <rect x="255.7277140446344" y="219.80365287572488" width="45" height="8" rx="4" fill="#c08050" transform="rotate(-10,278.2277140446344,223.80365287572488)"/>
+    <rect x="213.4818042745552" y="271.64138439171415" width="60" height="8" rx="4" fill="#c08050" transform="rotate(0,243.4818042745552,275.64138439171415)"/>
+    <rect x="180.78506651276103" y="337.3725501927553" width="30" height="8" rx="4" fill="#d89868" transform="rotate(10,195.78506651276103,341.3725501927553)"/>
+    <rect x="234.83834503560612" y="416.4438185775377" width="45" height="8" rx="4" fill="#c08050" transform="rotate(20,257.33834503560615,420.4438185775377)"/>
+  </g><g>
+    <ellipse cx="210" cy="200" rx="25" ry="8" fill="#8a5028" opacity="0.5" transform="rotate(-10,210,200)"/><ellipse cx="245" cy="220" rx="25" ry="8" fill="#8a5028" opacity="0.5" transform="rotate(0,245,220)"/><ellipse cx="280" cy="240" rx="25" ry="8" fill="#8a5028" opacity="0.5" transform="rotate(10,280,240)"/>
+  </g><ellipse cx="540" cy="200" rx="110" ry="80" fill="#f0ead8"/>
+    <ellipse cx="538" cy="196" rx="95" ry="65" fill="#ddd6c0" opacity="0.2"/><g>
+    <rect x="460" y="310" width="30" height="10" rx="3" fill="#8a4888" transform="rotate(-30,475,315)"/>
+    <rect x="505" y="310" width="30" height="10" rx="3" fill="#6a2868" transform="rotate(-5,520,315)"/>
+    <rect x="550" y="310" width="30" height="10" rx="3" fill="#6a2868" transform="rotate(20,565,315)"/>
+    <rect x="595" y="310" width="30" height="10" rx="3" fill="#8a4888" transform="rotate(-15,610,315)"/>
+    <rect x="460" y="345" width="30" height="10" rx="3" fill="#6a2868" transform="rotate(10,475,350)"/>
+    <rect x="505" y="345" width="30" height="10" rx="3" fill="#6a2868" transform="rotate(-25,520,350)"/>
+    <rect x="550" y="345" width="30" height="10" rx="3" fill="#8a4888" transform="rotate(0,565,350)"/>
+    <rect x="595" y="345" width="30" height="10" rx="3" fill="#6a2868" transform="rotate(25,610,350)"/>
+    <rect x="460" y="380" width="30" height="10" rx="3" fill="#6a2868" transform="rotate(-10,475,385)"/>
+    <rect x="505" y="380" width="30" height="10" rx="3" fill="#8a4888" transform="rotate(15,520,385)"/>
+    <rect x="550" y="380" width="30" height="10" rx="3" fill="#6a2868" transform="rotate(-20,565,385)"/>
+    <rect x="595" y="380" width="30" height="10" rx="3" fill="#6a2868" transform="rotate(5,610,385)"/>
+  </g>
+</svg>
