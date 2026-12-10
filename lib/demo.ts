@@ -3,17 +3,17 @@ import type { Catalog, Category } from "./types.ts";
 // Dados de exemplo, usados só enquanto o Supabase não está configurado.
 // Preços e macros são fictícios: substitua pelos valores reais no painel.
 const IMG: Record<number, string> = {
-  1: "/dishes/sobrecoxa-primavera-fitness.svg",
-  2: "/dishes/lagarto-cebola-fitness.svg",
-  3: "/dishes/tilapia-espinafre-fitness.svg",
-  4: "/dishes/pernil-acebolado-fitness.svg",
-  5: "/dishes/frango-agridoce-fitness.svg",
-  6: "/dishes/polenta-bolonhesa-fitness.svg",
-  7: "/dishes/sobrecoxa-primavera-lowcarb.svg",
-  8: "/dishes/lagarto-cebola-lowcarb.svg",
-  9: "/dishes/tilapia-espinafre-lowcarb.svg",
-  10: "/dishes/pernil-acebolado-lowcarb.svg",
-  11: "/dishes/charuto-repolho-lowcarb.svg",
+  1: "/dishes/sobrecoxa-primavera-fitness.webp",
+  2: "/dishes/lagarto-cebola-fitness.webp",
+  3: "/dishes/tilapia-espinafre-fitness.webp",
+  4: "/dishes/pernil-acebolado-fitness.webp",
+  5: "/dishes/frango-agridoce-fitness.webp",
+  6: "/dishes/polenta-bolonhesa-fitness.webp",
+  7: "/dishes/sobrecoxa-primavera-lowcarb.webp",
+  8: "/dishes/lagarto-cebola-lowcarb.webp",
+  9: "/dishes/tilapia-espinafre-lowcarb.webp",
+  10: "/dishes/pernil-acebolado-lowcarb.webp",
+  11: "/dishes/charuto-repolho-lowcarb.webp",
 };
 
 const d = (n: number, category: Category, name: string, description: string, price_cents: number,

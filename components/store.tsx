@@ -114,8 +114,8 @@ export function Store({ catalog, storeName, whatsapp, payments }:
             return (
               <li key={dish.id} className="flex flex-col gap-3">
                 {dish.image_url
-                  ? <img src={dish.image_url} alt={dish.name} loading="lazy" className="aspect-[4/3] w-full rounded-lg object-cover" />
-                  : <div className="grid aspect-[4/3] place-items-center rounded-lg bg-border/50 text-sm text-muted-foreground">Foto do prato</div>}
+                  ? <img src={dish.image_url} alt={dish.name} loading="lazy" className="aspect-[3/2] w-full rounded-lg object-cover" />
+                  : <div className="grid aspect-[3/2] place-items-center rounded-lg bg-border/50 text-sm text-muted-foreground">Foto do prato</div>}
                 <div className="flex-1">
                   <h3 className="text-lg font-semibold leading-snug">{dish.name}</h3>
                   <p className="mt-1 text-sm text-muted-foreground">{dish.description}</p>
