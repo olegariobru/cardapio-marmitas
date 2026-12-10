@@ -21,7 +21,11 @@
   --color-protein: var(--protein); --color-carbs: var(--carbs); --color-fat: var(--fat);
   --font-sans: "Instrument Sans Variable", system-ui, sans-serif;
 }
-body { background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+body {
+  background: var(--background) url("/pattern-frutas.svg") repeat;
+  background-size: 360px;
+  color: var(--foreground); font-family: var(--font-sans);
+}
 h1, h2, h3 { letter-spacing: -0.02em; text-wrap: balance; }
 :focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
 button:not(:disabled), summary { cursor: pointer; }
